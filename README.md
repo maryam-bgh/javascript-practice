@@ -8,6 +8,11 @@ Small exercises to strengthen my JavaScript fundamentals.
 |---|----------|-------|
 | 01 | [Greeting](week-01/01-greet.js) | Functions, template literals |
 
+
+## Technologies
+
+- JavaScript
+
 ## How to run
 
-node week-01/01-greet.js
+node week-01/01-greet.js   
