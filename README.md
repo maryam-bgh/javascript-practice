@@ -1,2 +1,13 @@
-# javascript-practice
-JavaScript exercises and mini projects
+# JavaScript Practice
+
+Small exercises to strengthen my JavaScript fundamentals.
+
+## Week 1
+
+| # | Exercise | Topic |
+|---|----------|-------|
+| 01 | [Greeting](week-01/01-greet.js) | Functions, template literals |
+
+## How to run
+
+node week-01/01-greet.js
